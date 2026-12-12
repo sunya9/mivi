@@ -34,7 +34,7 @@
     "mediabunny": "^1.66.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-error-boundary": "^6.1.6",
+    "react-error-boundary": "^6.1.7",
     "react-hotkeys-hook": "^5.4.0",
     "standardized-audio-context": "^25.3.77",
     "tailwindcss": "^4.3.5"
